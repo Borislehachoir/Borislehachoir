@@ -27,6 +27,7 @@ Et d'autres idées qui finiront (peut-être) par se retrouver ici !
 - **Front-end :** HTML, CSS, JavaScript
 - **Back-end :** PHP, SQL, notions de Node.js
 - **Versioning :** Git, GitHub
+- **Intelligences artificielles** : ChatGPT, Claude, GitHub Copilot, Perplexity
 
 ## Philosophie
 
